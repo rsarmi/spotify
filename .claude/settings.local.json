@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python create_deep_atmospheric_playlist.py:*)"
+    ]
+  }
+}
