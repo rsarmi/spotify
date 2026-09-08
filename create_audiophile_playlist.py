@@ -12,7 +12,7 @@ import base64
 
 # Credenciales de Spotify
 CLIENT_ID = "30e3bdb07a79463d90cd89c5d3052eba"
-CLIENT_SECRET = "8b81642e82004b13b5928e819d549ec0"
+CLIENT_SECRET = os.environ["SPOTIFY_CLIENT_SECRET"]  # export SPOTIFY_CLIENT_SECRET=... antes de ejecutar
 REDIRECT_URI = "http://127.0.0.1:8888/callback"
 
 # Scopes necesarios para crear playlists
